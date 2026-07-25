@@ -1,0 +1,14 @@
+# Compiled binaries
+*.exe
+marketplace
+*.o
+*.out
+
+# Runtime data files (generated when the program runs)
+produce_data.txt
+orders_data.txt
+
+# OS/editor junk
+.vscode/
+*.swp
+Thumbs.db
